@@ -1,0 +1,20 @@
+{
+  "last_scan_at": "2026-12-29T10:38:26Z",
+  "reserved_slots": [
+    {
+      "slot_id": "SEC-01",
+      "category": "llm-redteaming-scanners",
+      "topic": "MCP Server 权限越界、工具投毒 (Tool Poisoning) 自动安全扫描器",
+      "status": "待补充",
+      "notes": "追踪 2026+ Agent 生态最前沿的 MCP 安全审计工具"
+    },
+    {
+      "slot_id": "SEC-02",
+      "category": "bug-bounty-platforms-guides",
+      "topic": "公开高额赏金漏洞报告 (Disclosed Reports) 分类学习索引",
+      "status": "待补充",
+      "notes": "提炼真实业务逻辑漏洞挖掘思维"
+    }
+  ],
+  "auto_discovered": []
+}

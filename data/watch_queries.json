@@ -1,0 +1,17 @@
+[
+  {
+    "label": "AI Security & Pentest Agents",
+    "query": "ai security agent OR llm vulnerability scannerappsec stars:>100 pushed:>2025-06-01",
+    "target_category": "ai-security-agents"
+  },
+  {
+    "label": "LLM Red Teaming & Guardrails",
+    "query": "llm red teaming OR prompt injection scanner stars:>100 pushed:>2025-06-01",
+    "target_category": "llm-redteaming-scanners"
+  },
+  {
+    "label": "Recon & Bug Bounty Tools",
+    "query": "bug bounty recon Nuclei OR sast scanner open source stars:>250 pushed:>2025-06-01",
+    "target_category": "recon-attack-surface"
+  }
+]

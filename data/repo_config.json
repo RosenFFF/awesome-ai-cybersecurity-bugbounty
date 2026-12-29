@@ -1,0 +1,21 @@
+{
+  "repo_key": "cybersec",
+  "owner": "RosenFFF",
+  "repo_name": "awesome-ai-cybersecurity-bugbounty",
+  "repo_url": "https://github.com/RosenFFF/awesome-ai-cybersecurity-bugbounty",
+  "pages_url": "https://rosenfff.github.io/awesome-ai-cybersecurity-bugbounty/",
+  "title": "Awesome AI Cybersecurity, Bug Bounty, AppSec & LLM Security",
+  "subtitle": "AI 网络安全、漏洞赏金（Bug Bounty）、代码安全审计与大模型攻防全景库：资产侦察 Recon、AI 渗透测试 Agent、SAST/DAST 扫描、LLM 提示词注入防护与 SOC2/等保合规",
+  "github_description": "AI 网络安全与漏洞赏金 (Bug Bounty) 全景知识库：ProjectDiscovery 资产侦察、AI 代码审计与渗透测试 Agent、Semgrep/CodeQL 漏洞挖掘、OWASP LLM 安全与红队评测、HackerOne 赏金实战与 SOC2 合规（含可视化门户与定时更新）",
+  "topics": [
+    "cybersecurity",
+    "bug-bounty",
+    "appsec",
+    "llm-security",
+    "pentesting",
+    "devsecops",
+    "osint",
+    "awesome-list"
+  ],
+  "overview_mermaid": "flowchart LR\n    R[\"01 攻击面侦察 Recon<br>子域名 / 端口 / 指纹测绘\"] --> A[\"02 AI 代码审计与扫描<br>SAST / Nuclei / AI Pentest\"] --> L[\"03 大模型与 Agent 安全<br>Prompt Injection / 红队评测\"] --> B[\"04 漏洞赏金与企业合规<br>HackerOne / SOC2 & 等保\"]"
+}
